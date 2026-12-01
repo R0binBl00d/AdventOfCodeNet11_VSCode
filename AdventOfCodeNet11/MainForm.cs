@@ -52,7 +52,7 @@ namespace AdventOfCodeNet11
       int y_offset = 30;
 
       int tabindex = 0;
-      for (int year = 2015; year <= 2025; year++)
+      for (int year = 2015; year <= 2026; year++)
       {
         // new TabPage
         TabPage tp = new System.Windows.Forms.TabPage();
@@ -75,6 +75,7 @@ namespace AdventOfCodeNet11
 
         for (int day = 1; day <= 25; day++)
         {
+          if (year >= 2025 && day > 12 ) continue;
           for (int part = 1; part <= 2; part++)
           {
             // Add new Button
@@ -164,7 +165,8 @@ namespace AdventOfCodeNet11
       //tabControl1.SelectTab(7); // 2022
       //tabControl1.SelectTab(8); // 2023
       //tabControl1.SelectTab(9); // 2024
-      tabControl1.SelectTab(10); // 2025
+      //tabControl1.SelectTab(10);// 2025
+      tabControl1.SelectTab(11); // 2026
 
       // last tab
       //this.tabControl1.SelectedTab = tabPages[tabPages.Count - 1];
