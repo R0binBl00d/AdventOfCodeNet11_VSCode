@@ -1,0 +1,61 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Build: AdventOfCodeNet11",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "dotnet build \"${workspaceFolder}/AdventOfCodeNet11/AdventOfCodeNet11.csproj\"",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Build: FileGeneratorForAocNet11",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "dotnet build \"${workspaceFolder}/FileGeneratorForAocNet11/FileGeneratorForAocNet11.csproj\"",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Run: AdventOfCodeNet11 (WinForms)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/AdventOfCodeNet11/bin/Debug/net11.0-windows/AdventOfCodeNet11.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/AdventOfCodeNet11",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Run: FileGeneratorForAocNet11 (Console)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/FileGeneratorForAocNet11/bin/Debug/net11.0/FileGeneratorForAocNet11.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/FileGeneratorForAocNet11",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Build & Run: AdventOfCodeNet11 (WinForms)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build AdventOfCodeNet11",
+      "program": "${workspaceFolder}/AdventOfCodeNet11/bin/Debug/net11.0-windows/AdventOfCodeNet11.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/AdventOfCodeNet11",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Build & Run: FileGeneratorForAocNet11 (Console)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build FileGeneratorForAocNet11",
+      "program": "${workspaceFolder}/FileGeneratorForAocNet11/bin/Debug/net11.0/FileGeneratorForAocNet11.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/FileGeneratorForAocNet11",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
